@@ -1,6 +1,6 @@
 # NSL-KDD-anomaly-detection
 
-A complete data analysis workflow, including exploratory data analysis, 
+A complete data analysis workflow through supervised learning models, including exploratory data analysis, 
 data preprocessing, model selection, and evaluation, was implemented to 
 perform anomaly detection on a classical network intrusion 
 dataset: NSL-KDD dataset. According to the results of the analysis, direct
